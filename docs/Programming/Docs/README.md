@@ -169,7 +169,7 @@ Document - 文档，存放上述Markdown文件的docs、pdf格式文件
 
 ## 适用的平台
 
-目前我们已经将这套方案启用于“APOCFLY 天启模拟飞行平台”上，您可以[点此](https://qm.qq.com/q/5qyq2c4n9m)加群。
+目前我们已经将这套方案启用于“ISFPFLY 天启模拟飞行平台”上，您可以[点此](https://qm.qq.com/q/5qyq2c4n9m)加群。
 
 
 

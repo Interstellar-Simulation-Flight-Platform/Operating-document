@@ -10,12 +10,12 @@ Tutorial-Contents
 
     注：打"*"代表有偿使用。
 
-- TeamSpeak: [ts.apocfly.com](ts3server://ts.apocfly.com)
-- EuroScope / Swift: fsd.apocfly.com
-- Chrome等网络浏览器: [www.apocfly.com](https://www.apocfly.com)
-- 文档站: [docs.apocfly.com](https://docs.apocfly.com)
-- 模飞资源网盘: [file.apocfly.com/apocfly](https://file.apocfly.com/apocfly)
-- Github: [github.com/apocfly](https://github.com/apocfly)
+- TeamSpeak: [ts.flyisfp.com](ts3server://ts.flyisfp.com)
+- EuroScope / Swift: fsd.flyisfp.com
+- Chrome等网络浏览器: [www.flyisfp.com](https://www.flyisfp.com)
+- 文档站: [docs.flyisfp.com](https://docs.flyisfp.com)
+- 模飞资源网盘: [file.flyisfp.com/flyisfp](https://file.flyisfp.com/flyisfp)
+- Github: [github.com/Interstellar-Simulation-Flight-Platform](https://github.com/Interstellar-Simulation-Flight-Platform)
 - ***Navigraph**: [navigraph.com](https://navigraph.com/)
 - ***Simbrief**: [simbrief.com](https://simbrief.com)
 - 班机航路查询: [aips.siniswift.com](https://aips.siniswift.com)

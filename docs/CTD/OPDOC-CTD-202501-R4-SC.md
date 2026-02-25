@@ -732,7 +732,7 @@ Sweatbox文本应含有对向含有潜在冲突的航空器，**10~12架次。**
 
 ## 第八章 监管运行
 !!! Note
-    注此运行模式目前处于试运行状态，如您有任何意见需要反馈的，请前往：[ctd@apocfly.com](mailto:ctd@apocfly.com)
+    注此运行模式目前处于试运行状态，如您有任何意见需要反馈的，请前往：[ctd@flyisfp.com](mailto:ctd@flyisfp.com)
 
     教员/教师的监管与此模式并不一致，他们需要以：XXXX_X_XXX的形式上线，例如：ZBAA_I_APP
 

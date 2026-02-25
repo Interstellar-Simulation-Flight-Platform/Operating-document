@@ -424,7 +424,7 @@ AIG映射包下载后需要手动解压到MSFS的community目录下，注意不�
 | ----------- | ----------------------------------------- | -------------- |
 | Name/desc.  | 该服务器显示的名字，可以任意填写          | 服务器的描述   |
 | Eco./type   | FSD (private)                             | FSD (legacy)   |
-| Addr./port  | fsd.apocfly.com                           | 6809           |
+| Addr./port  | fsd.flyisfp.com                           | 6809           |
 | Real name   | 自己的昵称 |                |
 | Id/password | 登录飞控的呼号                            | 登录飞控的密码 |
 
@@ -469,7 +469,7 @@ Swift 版本不同该页面可能会有些许不同，但操作逻辑相同
 
 - 检查上方Network 选项框，选择Other Servers
 
-- 下面选择APOC服务器
+- 下面选择ISFP服务器
 
 - Login这里需要检查是否是Normal位置，如果不是，检查模拟器启动是否正常
 
@@ -504,11 +504,11 @@ Swift 版本不同该页面可能会有些许不同，但操作逻辑相同
 
 !!! Note
 
-    注：如果您对此部分感到困惑，不妨试试我们的网页提交计划功能，[点此进入](https://www.apocfly.com/flight-plan)
+    注：如果您对此部分感到困惑，不妨试试我们的网页提交计划功能，[点此进入](https://www.flyisfp.com/flight-plan)
         
     !!! Note
 
-        此功能仅限[APOC模拟飞行平台](https://www.apocfly.com)使用
+        此功能仅限[ISFP模拟飞行平台](https://www.flyisfp.com)使用
 
 ![image095](./Connected_Flight_Tutorial_assets/image095.png)
 
@@ -572,7 +572,7 @@ Swift 版本不同该页面可能会有些许不同，但操作逻辑相同
     注：在管制空域内，此处提交的内容只需要提交一次，若您认为飞行计划有问题或管制员告知您的飞行计划有误时，您仅需要在您的飞机上进行更改，而您的计划，管制员会帮忙进行更改。
     !!! Note
 
-        此功能仅限[APOC模拟飞行平台](https://www.apocfly.com)使用
+        此功能仅限[ISFP模拟飞行平台](https://www.flyisfp.com)使用
     
 ---
 
@@ -598,7 +598,7 @@ Swift 版本不同该页面可能会有些许不同，但操作逻辑相同
     
     那么证明您的计划已经在网页提交了，但是本次飞行的航班呼号和网页提交的不同，请您回至[connect页面](#51-connect)重新检查
     !!! Note
-        此功能仅限[APOC模拟飞行平台](https://www.apocfly.com)使用
+        此功能仅限[ISFP模拟飞行平台](https://www.flyisfp.com)使用
 
 ---
 

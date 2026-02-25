@@ -36,10 +36,10 @@ features = [
 
 
 [project]
-site_name = "APOCFLY模拟飞行·文档站"
-site_url = "https://docs.apocfly.com"
-repo_url = "https://github.com/apocfly/Operating-document"
-repo_name = "apocfly/Operating-document"
+site_name = "ISFPFLY模拟飞行·文档站"
+site_url = "https://docs.flyisfp.com"
+repo_url = "https://github.com/Interstellar-Simulation-Flight-Platform/Operating-document"
+repo_name = "Interstellar-Simulation-Flight-Platform/Operating-document"
 edit_uri = "edit/main/docs/"
 
 site_description = "Use Markdown language to finish the Operating document."
@@ -72,7 +72,7 @@ extra_javascript = ["javascripts/feedback.js"]
 # property: foobar
 
 [project.extra]
-homepage = "https://www.apocfly.com"
+homepage = "https://www.flyisfp.com"
 
 [project.extra.consent]
 title = "Cookie 许可"
@@ -112,7 +112,7 @@ pygments_lang_class = true
 
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
-link = "https://github.com/apocfly/Operating-document"
+link = "https://github.com/Interstellar-Simulation-Flight-Platform/Operating-document"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/bilibili"
