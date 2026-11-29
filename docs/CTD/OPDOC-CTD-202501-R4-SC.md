@@ -204,7 +204,7 @@ Solo - 能够胜任该席位的放单标准，但缺少一定的经验。
 
 客座(Transfer and Visiting Controller)  -  通过一种方式，使得别的平台的管制能够以**简单**的方式加入（需符合2.14的有关规定）。
 
-平移(Translation) - 通过一种方式，使别的平台的管制能够以**更简单**的方式加入，且负责后续权限晋升的培训工作。平台暂不接受此模式。
+平移(Translation) - 通过一种方式，使别的平台的管制能够以**更简单**的方式加入，且负责后续权限晋升的培训工作。
 
 
 
@@ -215,10 +215,9 @@ Solo - 能够胜任该席位的放单标准，但缺少一定的经验。
 | 权限中文名               | 英语全称                      | 缩写            | 管制范围                                           | 备注         |
 | ------------------------ | ----------------------------- | --------------- | -------------------------------------------------- | ------------ |
 | 观察员                   | Observer                      | OBS             |                                                    | 仅能进行观察 |
-| 塔台管制员<br />（见习） | Student 1 Under Mentoring     | S1 UM、S1 见习  | GND/DEL<br />Ground/Delivery<br />（地面/放行）    |              |
-| 塔台管制员<br />（正式） | Student 1                     | S1              | GND/DEL<br />Ground/Delivery<br />（地面/放行）    |              |
-| 无                       | Student 1 Solo                | S1 Solo         | GND/DEL<br />Ground/Delivery<br />（地面/放行）    |              |
-| 塔台管制员<br />（资深） | Student 2                     | S2              | TWR<br />Tower<br />（塔台）                       |              |
+| 塔台管制员<br />（见习） | Student 2 Under Mentoring     | S2 UM、S2 见习  | TWR/GND/DEL<br />Tower/Ground/Delivery<br />（塔台/地面/放行）    |              |
+| 塔台管制员<br />（正式） | Student 2                     | S2              | TWR/GND/DEL<br />Tower/Ground/Delivery<br />（塔台/地面/放行）    |              |
+| 无                       | Student 2 Solo                | S2 Solo         | TWR/GND/DEL<br />Tower/Ground/Delivery<br />（塔台/地面/放行）    |              |
 | 非雷达管制员             | Tier 2                        | T2              | Procedural<br />Tower<br />（塔台）                |              |
 | 进近管制员<br />（见习） | Student 3 Under Mentoring     | S3 UM、S3 见习  | TMA<br />Termina Control Area<br />（终端）        |              |
 | 无                       | Student 3 Solo                | S3 Solo         | TMA<br />Termina Control Area<br />（终端）        |              |
