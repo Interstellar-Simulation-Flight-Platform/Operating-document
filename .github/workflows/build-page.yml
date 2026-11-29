@@ -35,4 +35,4 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           push: true
-          tags: halfnothing/operation-document:latest
+          tags: quanquan/operation-document:latest

@@ -32,4 +32,4 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           push: true
-          tags: halfnothing/operation-document:${{ github.ref_name }}
+          tags: quanquan/operation-document:${{ github.ref_name }}
